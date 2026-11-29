@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* Ocultar scrollbar horizontal en cintas de meses manteniendo el deslizamiento táctil */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
